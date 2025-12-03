@@ -1,0 +1,86 @@
+.card {
+  position: relative;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--color-shade);
+  max-width: 255px;
+  flex: 1 0 calc(25% - 30px);
+  margin-top: 60px;
+}
+
+.card__wrapper {
+  background-image: url(../images/image4.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: var(--color-shade);
+  padding: 30px 16px 30px 16px;
+  min-height: 180px;
+}
+
+.card__wrapper_wood {
+  background-image: url(../images/image1.png);
+}
+
+.card__wrapper_leaf {
+  background-image: url(../images/image2.png);
+}
+
+.card__wrapper_plant {
+  background-image: url(../images/image4.png);
+}
+
+.card__wrapper_flower {
+  background-image: url(../images/image3.png);
+}
+
+.card__content {
+  padding: 16px 16px 24px 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 313px;
+  justify-content: space-between;
+  
+}
+
+.card__title {
+  color: var(--color-white);
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+.card__number {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+.card__number2 {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.card__description {
+  margin-bottom: 16px;
+  color: var(--color-grey);
+  font-size: 20px;
+}
+.card__details {
+  border: 1px solid var(--color-primary-green);
+  color: var(--color-primary-green);
+  padding: 10.5px 29px;
+  background-color: transparent;
+  cursor: pointer;
+  font-family: "Open Sans";
+  font-size: 16px;
+}
+.card__details:focus {
+  outline: 1px solid var(--color-primary-green);
+  outline-offset: 2px;
+}
+.card__details:hover {
+  background-color: var(--color-primary-green);
+  transition: all 0.5s ease-in;
+  color: #0b1919;
+}
+.card__details:active {
+  background-color: #688b05;
+}

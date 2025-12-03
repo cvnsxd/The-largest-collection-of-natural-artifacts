@@ -1,0 +1,18 @@
+.section-title {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-white);
+  font-size: 60px;
+  font-weight: 900;
+  max-width: 629px;
+  line-height: 100%;
+  z-index: 1;
+}
+.section-description {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-white);
+  max-width: 675px;
+  line-height: 150%;
+  z-index: 1; 
+}

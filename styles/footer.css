@@ -1,0 +1,35 @@
+.footer__links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+  background-color: var(--color-shade);
+}
+.footer__link {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+  gap: 30px;
+  cursor: pointer;
+}
+
+.footer__bottom {
+  text-align: center;
+  font-size: 20px;
+  background-color: var(--color-bg-grey);
+  color: var(--color-grey)
+}
+.footer__link:hover svg {
+  fill: var(--color-primary-green);
+}
+.footer__link svg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: fill 0.2s case-in-out;
+  fill: var(--color-grey);
+}
+.footer__link:focus {
+  outline: 2px solid #83a440;
+}

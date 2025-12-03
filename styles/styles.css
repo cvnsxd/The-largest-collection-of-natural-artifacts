@@ -1,0 +1,24 @@
+:root {
+  --color-white: #ffffff;
+  --color-primary-green: #bae249;
+  --color-grey: #899d9d;
+  --color-bg-grey: #1d2f30;
+  --color-shade: #0b1919;
+
+  --font-xl: 60px;
+  --font-m: 48px;
+}
+.arrow {
+  transition: all 0.3s ease;
+}
+
+.items {
+  display: flex;
+  gap: 30px;
+  padding-left: calc(50% - 1110px / 2);
+  padding-right: calc(50% - 1110px / 2);
+}
+
+.position {
+  border: 2px solid #fa0202;
+}

@@ -1,0 +1,38 @@
+.support {
+  padding-top: 60px;
+  padding-bottom: 24px;
+  background-image: url(../images/bg4.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-left: calc(50% - 1110px / 2);
+  padding-right: calc(50% - 1110px / 2);
+  position: relative;
+}
+.support::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: rgba(29, 47, 48, 0.7);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.support__title {
+  position: relative;
+  z-index: 1;
+  color:  var(--color-white);
+  font-family: "Cormorant";
+  font-size: 48px;
+  font-style: italic;
+}
+.support__description {
+  z-index: 0;
+  position: relative;
+  color: var(--color-white);
+  font-size: 16px;
+  font-family: "Open Sans";
+  margin-bottom: 24px;
+}
